@@ -1,0 +1,93 @@
+{
+  "lastToken": 100,
+  "lastItem": 8,
+  "users": [
+    {
+      "id": "101",
+      "name": "Ishan",
+      "salt": "d9c07a1f49a2fcb3c4359f014ddfb43c",
+      "hash": "3ea57266f9f465e29f7fceb3d274b804e70157f31c2cefc805992ba1f32f6c4d"
+    }
+  ],
+  "sessions": [
+    {
+      "key": "4bb566b05489c8fb59e3ce26f48868f7c0064dbd21b8a499",
+      "id": "101"
+    }
+  ],
+  "orders": [],
+  "menu": [
+    {
+      "id": 1,
+      "name": "Samosa",
+      "price": 15,
+      "mins": 2,
+      "category": "Snacks",
+      "icon": "🥟",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Sandwich",
+      "price": 40,
+      "mins": 5,
+      "category": "Snacks",
+      "icon": "🥪",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Burger",
+      "price": 50,
+      "mins": 7,
+      "category": "Snacks",
+      "icon": "🍔",
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Maggi",
+      "price": 30,
+      "mins": 6,
+      "category": "Meals",
+      "icon": "🍜",
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Veg Thali",
+      "price": 80,
+      "mins": 10,
+      "category": "Meals",
+      "icon": "🍛",
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Tea",
+      "price": 10,
+      "mins": 3,
+      "category": "Drinks",
+      "icon": "☕",
+      "available": true
+    },
+    {
+      "id": 7,
+      "name": "Cold Coffee",
+      "price": 35,
+      "mins": 4,
+      "category": "Drinks",
+      "icon": "🥤",
+      "available": true
+    },
+    {
+      "id": 8,
+      "name": "Ice Cream",
+      "price": 25,
+      "mins": 1,
+      "category": "Desserts",
+      "icon": "🍨",
+      "available": true
+    }
+  ]
+}

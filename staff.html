@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canteen Staff</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><h1>👨‍🍳 Staff Dashboard</h1><button id="theme">🌓</button></header>
+<main>
+  <form class="card" id="login"><input id="pin" type="password" placeholder="Staff PIN"><p><button>Open dashboard</button></p></form>
+  <p id="msg" role="alert"></p>
+  <div id="dash" hidden>
+    <div class="grid" id="stats"></div>
+    <h2>Live orders</h2><div class="cols" id="board"></div>
+    <h2>Sales, last 7 days (Rs)</h2><div class="card chart" id="chart"></div>
+    <h2>Menu manager</h2><div class="card" id="items"></div>
+    <form class="card" id="add">
+      <b>Add item</b>
+      <input id="n" placeholder="Name" required><input id="pr" type="number" placeholder="Price (Rs)" required>
+      <input id="mi" type="number" placeholder="Preparation minutes" required>
+      <select id="ca"><option>Snacks</option><option>Meals</option><option>Drinks</option><option>Desserts</option></select>
+      <p><button>Add to menu</button></p>
+    </form>
+    <button id="csv">Download records (CSV)</button>
+  </div>
+</main>
+<script src="/common.js"></script><script src="/staff.js"></script>
+</body></html>

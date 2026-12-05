@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Canteen</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><h1>🍽️ Smart Canteen</h1><span id="who"></span><button id="theme">🌓</button><button id="logout" hidden>Log out</button></header>
+<main>
+  <form class="card" id="auth">
+    <h2>Student login</h2>
+    <input id="uid" placeholder="Student ID" required>
+    <input id="uname" placeholder="Your name (only for new account)">
+    <input id="pass" type="password" placeholder="Password (6+ characters)" required>
+    <p><button name="mode" value="login">Log in</button><button name="mode" value="register" class="alt">Create account</button></p>
+  </form>
+  <p id="msg" role="alert"></p>
+  <div id="app" hidden>
+    <section id="active"></section>
+    <h2>Menu</h2>
+    <input id="search" placeholder="🔍 Search food">
+    <div id="cats"></div>
+    <div class="grid" id="menu"></div>
+    <div class="card" style="margin-top:16px">
+      <h3>🛒 Your cart</h3><div id="cart"></div>
+      <label>Pickup time (optional)<input id="pickup" type="time"></label>
+      <input id="note" placeholder="Note for kitchen" maxlength="100">
+      <p><button id="place">Place pre-order (pay at counter)</button></p>
+    </div>
+    <h2>Order history</h2><div id="history"></div>
+  </div>
+</main>
+<script src="/common.js"></script><script src="/app.js"></script>
+</body></html>
